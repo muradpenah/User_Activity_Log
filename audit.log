@@ -1,0 +1,104 @@
+[2025-11-20 01:16:50.069] | USER: system | TYPE: LOGIN | DETAILS: Tətbiq başladıldı (JavaFX)
+[2025-11-20 01:17:50.320] | USER: admin_fx | TYPE: CREATE | DETAILS: Yeni məhsul əlavə edildi: ID-1
+[2025-11-20 01:17:58.189] | USER: admin_fx | TYPE: DATA_CHANGE | DETAILS: ID-1, Miqdar dəyişdirildi: 1 -> 2
+[2025-11-20 01:19:08.651] | USER: system | TYPE: LOGOUT | DETAILS: Tətbiq bağlandı
+[2025-11-20 01:21:27.800] | USER: system | TYPE: LOGIN | DETAILS: Tətbiq başladıldı (JavaFX)
+[2025-11-20 01:21:52.163] | USER: admin_fx | TYPE: DELETE | DETAILS: Məhsul silindi: ID-1
+[2025-11-20 01:22:15.573] | USER: admin_fx | TYPE: CREATE | DETAILS: Yeni məhsul əlavə edildi: ID-1
+[2025-11-20 01:22:52.532] | USER: admin_fx | TYPE: CREATE | DETAILS: Yeni məhsul əlavə edildi: ID-2
+[2025-11-20 01:24:39.032] | USER: system | TYPE: LOGOUT | DETAILS: Tətbiq bağlandı
+[2025-11-20 01:32:51.146] | USER: system | TYPE: LOGIN | DETAILS: Tətbiq başladıldı (JavaFX)
+[2025-11-20 01:33:03.843] | USER: system | TYPE: LOGOUT | DETAILS: Tətbiq bağlandı
+[2025-11-20 01:33:41.962] | USER: system | TYPE: LOGIN | DETAILS: Tətbiq başladıldı (JavaFX)
+[2025-11-20 01:34:11.157] | USER: admin_fx | TYPE: DATA_CHANGE | DETAILS: ID-2, Qiymət dəyişdirildi: 55.40 AZN -> 60.00 AZN
+[2025-11-20 01:35:00.849] | USER: system | TYPE: LOGOUT | DETAILS: Tətbiq bağlandı
+[2025-11-20 01:35:12.550] | USER: system | TYPE: LOGIN | DETAILS: Tətbiq başladıldı (JavaFX)
+[2025-11-20 01:35:26.738] | USER: system | TYPE: LOGOUT | DETAILS: Tətbiq bağlandı
+[2025-11-20 01:39:00.348] | USER: system | TYPE: LOGIN | DETAILS: Tətbiq başladıldı (JavaFX)
+[2025-11-20 01:39:35.773] | USER: system | TYPE: LOGOUT | DETAILS: Tətbiq bağlandı
+[2025-11-20 02:02:07.462] | USER: admin | TYPE: LOGIN | DETAILS: Admin kimi daxil oldu.
+[2025-11-20 02:02:08.414] | USER: system | TYPE: LOGIN | DETAILS: Tətbiq başladıldı (JavaFX)
+[2025-11-20 02:02:44.321] | USER: admin_fx | TYPE: CREATE | DETAILS: Yeni məhsul əlavə edildi: ID-3
+[2025-11-20 02:03:00.322] | USER: system | TYPE: LOGOUT | DETAILS: Tətbiq bağlandı
+[2025-11-20 02:03:17.399] | USER: Murad | TYPE: LOGIN | DETAILS: Guest kimi daxil oldu.
+[2025-11-20 02:03:18.354] | USER: system | TYPE: LOGIN | DETAILS: Tətbiq başladıldı (JavaFX)
+[2025-11-20 02:03:45.488] | USER: system | TYPE: LOGOUT | DETAILS: Tətbiq bağlandı
+[2025-11-20 02:30:21.223] | USER: admin | TYPE: LOGIN | DETAILS: ADMIN kimi daxil oldu.
+[2025-11-20 02:30:22.176] | USER: system | TYPE: LOGIN | DETAILS: Tətbiq başladıldı (JavaFX)
+[2025-11-20 02:30:47.296] | USER: system | TYPE: LOGOUT | DETAILS: Tətbiq bağlandı
+[2025-11-20 02:31:11.032] | USER: system | TYPE: LOGIN | DETAILS: Tətbiq başladıldı (JavaFX)
+[2025-11-20 02:31:21.830] | USER: system | TYPE: LOGOUT | DETAILS: Tətbiq bağlandı
+[2025-11-20 02:31:36.153] | USER: Murad | TYPE: LOGIN | DETAILS: GUEST kimi daxil oldu.
+[2025-11-20 02:31:37.117] | USER: system | TYPE: LOGIN | DETAILS: Tətbiq başladıldı (JavaFX)
+[2025-11-20 02:31:41.963] | USER: system | TYPE: LOGOUT | DETAILS: Tətbiq bağlandı
+[2025-11-20 02:31:52.845] | USER: admin | TYPE: LOGIN | DETAILS: ADMIN kimi daxil oldu.
+[2025-11-20 02:31:53.778] | USER: system | TYPE: LOGIN | DETAILS: Tətbiq başladıldı (JavaFX)
+[2025-11-20 02:32:23.115] | USER: system | TYPE: LOGOUT | DETAILS: Tətbiq bağlandı
+[2025-11-20 02:32:34.882] | USER: Murad | TYPE: LOGIN | DETAILS: GUEST kimi daxil oldu.
+[2025-11-20 02:32:35.885] | USER: system | TYPE: LOGIN | DETAILS: Tətbiq başladıldı (JavaFX)
+[2025-11-20 02:32:49.977] | USER: system | TYPE: LOGOUT | DETAILS: Tətbiq bağlandı
+[2025-11-20 02:33:05.121] | USER: system | TYPE: LOGIN | DETAILS: Tətbiq başladıldı (JavaFX)
+[2025-11-20 02:33:22.421] | USER: system | TYPE: LOGOUT | DETAILS: Tətbiq bağlandı
+[2025-11-20 02:33:35.324] | USER: Azer | TYPE: LOGIN | DETAILS: GUEST kimi daxil oldu.
+[2025-11-20 02:33:36.250] | USER: system | TYPE: LOGIN | DETAILS: Tətbiq başladıldı (JavaFX)
+[2025-11-20 02:33:44.121] | USER: system | TYPE: LOGOUT | DETAILS: Tətbiq bağlandı
+[2025-11-20 02:37:32.048] | USER: admin | TYPE: LOGIN | DETAILS: ADMIN kimi daxil oldu.
+[2025-11-20 02:37:32.163] | USER: system | TYPE: LOGOUT | DETAILS: Tətbiq bağlandı
+[2025-11-20 02:38:24.228] | USER: admin | TYPE: LOGIN | DETAILS: ADMIN kimi daxil oldu.
+[2025-11-20 02:38:24.349] | USER: system | TYPE: LOGOUT | DETAILS: Tətbiq bağlandı
+[2025-11-20 02:40:04.298] | USER: admin | TYPE: LOGIN | DETAILS: ADMIN kimi daxil oldu.
+[2025-11-20 02:40:05.278] | USER: system | TYPE: LOGIN | DETAILS: Tətbiq başladıldı (JavaFX)
+[2025-11-20 02:40:47.513] | USER: system | TYPE: LOGOUT | DETAILS: Tətbiq bağlandı
+[2025-11-20 02:40:59.951] | USER: Murad | TYPE: LOGIN | DETAILS: GUEST kimi daxil oldu.
+[2025-11-20 02:41:00.928] | USER: system | TYPE: LOGIN | DETAILS: Tətbiq başladıldı (JavaFX)
+[2025-11-20 02:41:13.822] | USER: system | TYPE: LOGOUT | DETAILS: Tətbiq bağlandı
+[2025-11-20 02:48:06.584] | USER: admin | TYPE: LOGIN | DETAILS: ADMIN kimi daxil oldu.
+[2025-11-20 02:48:07.557] | USER: system | TYPE: LOGIN | DETAILS: Tətbiq başladıldı (JavaFX)
+[2025-11-20 02:48:19.192] | USER: system | TYPE: LOGOUT | DETAILS: Tətbiq bağlandı
+[2025-11-20 02:51:10.282] | USER: admin | TYPE: LOGIN | DETAILS: ADMIN kimi daxil oldu.
+[2025-11-20 02:51:11.390] | USER: system | TYPE: LOGIN | DETAILS: Tətbiq başladıldı (JavaFX)
+[2025-11-20 02:51:30.018] | USER: admin_fx | TYPE: CREATE | DETAILS: Yeni məhsul əlavə edildi: ID-4
+[2025-11-20 02:51:47.111] | USER: admin_fx | TYPE: DATA_CHANGE | DETAILS: ID-4, Qiymət dəyişdirildi: 4.00 AZN -> 5.00 AZN
+[2025-11-20 02:51:54.975] | USER: admin_fx | TYPE: DATA_CHANGE | DETAILS: ID-4, Miqdar dəyişdirildi: 12 -> 30
+[2025-11-20 02:52:14.812] | USER: system | TYPE: LOGOUT | DETAILS: Tətbiq bağlandı
+[2025-11-20 02:52:27.449] | USER: Murad | TYPE: LOGIN | DETAILS: GUEST kimi daxil oldu.
+[2025-11-20 02:52:28.562] | USER: system | TYPE: LOGIN | DETAILS: Tətbiq başladıldı (JavaFX)
+[2025-11-20 02:52:56.083] | USER: admin_fx | TYPE: DATA_CHANGE | DETAILS: ID-4, Qiymət dəyişdirildi: 5.00 AZN -> 5.50 AZN
+[2025-11-20 02:53:03.575] | USER: system | TYPE: LOGOUT | DETAILS: Tətbiq bağlandı
+[2025-11-20 02:53:15.970] | USER: admin | TYPE: LOGIN | DETAILS: ADMIN kimi daxil oldu.
+[2025-11-20 02:53:16.961] | USER: system | TYPE: LOGIN | DETAILS: Tətbiq başladıldı (JavaFX)
+[2025-11-20 02:56:28.658] | USER: system | TYPE: LOGOUT | DETAILS: Tətbiq bağlandı
+[2025-11-20 03:04:07.993] | USER: Murad | TYPE: LOGIN | DETAILS: GUEST kimi daxil oldu.
+[2025-11-20 03:04:09.085] | USER: system | TYPE: LOGIN | DETAILS: Tətbiq başladıldı (JavaFX)
+[2025-11-20 03:04:20.444] | USER: Murad | TYPE: DATA_CHANGE | DETAILS: ID-4, Qiymət dəyişdirildi: 5.50 AZN -> 7.00 AZN
+[2025-11-20 03:04:28.159] | USER: Murad | TYPE: DATA_CHANGE | DETAILS: ID-4, Miqdar dəyişdirildi: 30 -> 15
+[2025-11-20 03:04:31.770] | USER: system | TYPE: LOGOUT | DETAILS: Tətbiq bağlandı
+[2025-11-20 03:04:43.862] | USER: admin | TYPE: LOGIN | DETAILS: ADMIN kimi daxil oldu.
+[2025-11-20 03:04:44.864] | USER: system | TYPE: LOGIN | DETAILS: Tətbiq başladıldı (JavaFX)
+[2025-11-20 03:05:25.558] | USER: admin | TYPE: DATA_CHANGE | DETAILS: ID-4, Qiymət dəyişdirildi: 7.00 AZN -> 6.00 AZN
+[2025-11-20 03:05:59.404] | USER: system | TYPE: LOGOUT | DETAILS: Tətbiq bağlandı
+[2025-11-20 03:06:13.336] | USER: Murad | TYPE: LOGIN | DETAILS: GUEST kimi daxil oldu.
+[2025-11-20 03:06:14.390] | USER: system | TYPE: LOGIN | DETAILS: Tətbiq başladıldı (JavaFX)
+[2025-11-20 03:06:44.353] | USER: system | TYPE: LOGOUT | DETAILS: Tətbiq bağlandı
+[2025-11-20 03:10:08.140] | USER: admin | TYPE: LOGIN | DETAILS: ADMIN kimi daxil oldu.
+[2025-11-20 03:10:09.133] | USER: system | TYPE: LOGIN | DETAILS: Tətbiq başladıldı (JavaFX)
+[2025-11-20 03:11:39.039] | USER: system | TYPE: LOGOUT | DETAILS: Tətbiq bağlandı
+[2025-11-20 03:11:54.182] | USER: Murad | TYPE: LOGIN | DETAILS: GUEST kimi daxil oldu.
+[2025-11-20 03:11:55.209] | USER: system | TYPE: LOGIN | DETAILS: Tətbiq başladıldı (JavaFX)
+[2025-11-20 03:13:33.102] | USER: system | TYPE: LOGOUT | DETAILS: Tətbiq bağlandı
+[2025-11-20 03:23:23.033] | USER: admin | TYPE: LOGIN | DETAILS: ADMIN kimi daxil oldu.
+[2025-11-20 03:23:23.924] | USER: system | TYPE: LOGIN | DETAILS: Tətbiq başladıldı (JavaFX)
+[2025-11-20 03:24:15.825] | USER: admin | TYPE: CREATE | DETAILS: Yeni məhsul əlavə edildi: ID-5
+[2025-11-20 03:24:53.260] | USER: admin | TYPE: DELETE | DETAILS: Məhsul silindi: ID-5
+[2025-11-20 03:25:31.076] | USER: admin | TYPE: DELETE | DETAILS: Məhsul silindi: ID-1
+[2025-11-20 03:27:32.116] | USER: system | TYPE: LOGOUT | DETAILS: Tətbiq bağlandı
+[2025-11-20 23:25:08.977] | USER: admin | TYPE: LOGIN | DETAILS: ADMIN kimi daxil oldu.
+[2025-11-20 23:25:10.049] | USER: system | TYPE: LOGIN | DETAILS: Tətbiq başladıldı (JavaFX)
+[2025-11-20 23:28:07.140] | USER: system | TYPE: LOGOUT | DETAILS: Tətbiq bağlandı
+[2025-11-22 10:25:40.414] | USER: system | TYPE: LOGOUT | DETAILS: Tətbiq bağlandı
+[2025-11-22 10:37:55.632] | USER: admin | TYPE: LOGIN | DETAILS: ADMIN kimi daxil oldu.
+[2025-11-22 10:37:56.542] | USER: system | TYPE: LOGIN | DETAILS: Tətbiq başladıldı (JavaFX)
+[2025-11-22 10:40:03.334] | USER: system | TYPE: LOGOUT | DETAILS: Tətbiq bağlandı
+[2025-11-22 10:40:22.915] | USER: murad | TYPE: LOGIN | DETAILS: GUEST kimi daxil oldu.
+[2025-11-22 10:40:23.928] | USER: system | TYPE: LOGIN | DETAILS: Tətbiq başladıldı (JavaFX)
+[2025-11-22 10:40:39.082] | USER: system | TYPE: LOGOUT | DETAILS: Tətbiq bağlandı
